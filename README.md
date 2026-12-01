@@ -77,6 +77,7 @@
 
 ### Raspberry Pi Pico 関連
 * [PicoSD](https://github.com/yunkya2/PicoSD) - Raspberry Pi Pico シリーズ用 microSD 子基板
+  * (BOOTH)[BOOTH商品ページ](https://yunkya2.booth.pm/items/9264340)
 * [pico-mdx](https://github.com/yunkya2/pico-mdx) - ラズパイPicoで動作するMDXファイルプレイヤー
   * (Qiita)[Raspberry Pi Pico Audio PackでX68000のMDXファイルを再生する](https://qiita.com/yunkya2/items/da423a2bee0266fbec44)
   * (Qiita)[Raspberry Pi PicoのBOOTSELボタンを使ってMDX playerを制御する](https://qiita.com/yunkya2/items/e415eed7b3bf4b637201)
