@@ -58,6 +58,8 @@
 #### X68000 Z
 * [x68kzremotedrv](https://github.com/yunkya2/x68kzremotedrv) - Raspberry Pi Pico Wを使ってX68000 ZからWindowsファイルシステムにアクセス
   * [ダウンロード](https://github.com/yunkya2/x68kzremotedrv/releases)
+* [MimicZ-Pico](https://github.com/yunkya2/MimicZ-Pico) - Raspberry Pi Pico Wを使って[くにちこ氏](https://kunichiko.ohnaka.jp/)の[MimicX アプリ](https://kunichiko.ohnaka.jp/products/mimicx)でX68000 Zを制御
+  * [ダウンロード](https://github.com/yunkya2/MimicZ-Pico/releases) 
 * [X68000ZキーボードLED制御(pyUSB)](https://github.com/yunkya2/x68kzkbd-pyusb) - X68000 ZのキーボードLEDをpyUSBを使ってPCから制御
 * [X68000ZキーボードLED制御(ラズパイPico)](https://github.com/yunkya2/x68kzkbd-pico) - X68000 ZのキーボードLEDをラズパイPicoから制御
 
