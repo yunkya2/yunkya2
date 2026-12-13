@@ -55,6 +55,10 @@
 * [Linux for X68000](https://github.com/yunkya2/linux-x68k) - Linux (uClinux) がX68000で動作!
   * [ダウンロード](https://github.com/yunkya2/linux-x68k/releases)
 
+#### Halfling68k
+* [Halfling68k](https://github.com/yunkya2/halfling68k) - Human68k互換(サブセット)のオペレーティングシステム
+  * [ダウンロード](https://github.com/yunkya2/halfling68k/releases)
+
 #### X68000 Z
 * [x68kzremotedrv](https://github.com/yunkya2/x68kzremotedrv) - Raspberry Pi Pico Wを使ってX68000 ZからWindowsファイルシステムにアクセス
   * [ダウンロード](https://github.com/yunkya2/x68kzremotedrv/releases)
