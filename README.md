@@ -1,5 +1,11 @@
 ### X68000 関連
 
+#### オペレーティングシステム
+* [Halfling68k](https://github.com/yunkya2/halfling68k) - Human68k互換(サブセット)のオペレーティングシステム
+  * [ダウンロード](https://github.com/yunkya2/halfling68k/releases)
+* [Linux for X68000](https://github.com/yunkya2/linux-x68k) - Linux (uClinux) がX68000で動作!
+  * [ダウンロード](https://github.com/yunkya2/linux-x68k/releases)
+
 #### プログラミング言語
 * [MicroPython for X68000](https://github.com/yunkya2/micropython-x68k) - X68000用MicroPython
   * [ダウンロード](https://github.com/yunkya2/micropython-x68k/releases)
@@ -50,14 +56,6 @@
 #### PilederX
 * [WiFi+PCMパイルダー](https://github.com/yunkya2/pilederx_wifipcm) - [PilederX](http://retropc.net/gimons/pilederx/index.html)に搭載することでWiFiアクセス機能を追加
   * [ダウンロード](https://github.com/yunkya2/pilederx_wifipcm/releases)
-
-#### Linux
-* [Linux for X68000](https://github.com/yunkya2/linux-x68k) - Linux (uClinux) がX68000で動作!
-  * [ダウンロード](https://github.com/yunkya2/linux-x68k/releases)
-
-#### Halfling68k
-* [Halfling68k](https://github.com/yunkya2/halfling68k) - Human68k互換(サブセット)のオペレーティングシステム
-  * [ダウンロード](https://github.com/yunkya2/halfling68k/releases)
 
 #### X68000 Z
 * [x68kzremotedrv](https://github.com/yunkya2/x68kzremotedrv) - Raspberry Pi Pico Wを使ってX68000 ZからWindowsファイルシステムにアクセス
