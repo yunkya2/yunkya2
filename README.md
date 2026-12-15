@@ -6,14 +6,7 @@
 * [Linux for X68000](https://github.com/yunkya2/linux-x68k) - Linux (uClinux) がX68000で動作!
   * [ダウンロード](https://github.com/yunkya2/linux-x68k/releases)
 
-#### プログラミング言語
-* [MicroPython for X68000](https://github.com/yunkya2/micropython-x68k) - X68000用MicroPython
-  * [ダウンロード](https://github.com/yunkya2/micropython-x68k/releases)
-  * [X68000版ドキュメント](https://github.com/yunkya2/micropython-x68k/blob/port-x68k/ports/x68k/README.md)
-
 #### 開発環境
-* (Qiita)[X68000の開発環境について](https://qiita.com/yunkya2/items/a02d04e9157b1e797983)
-* (Qiita)[macOSで始めるX68000開発環境構築](https://qiita.com/yunkya2/items/2a3bf750a7b578d282dc)
 * [elf2x68k](https://github.com/yunkya2/elf2x68k) - X68kクロス開発環境
   * [ダウンロード](https://github.com/yunkya2/elf2x68k/releases)
 * [gdbserver-x68k](https://github.com/yunkya2/gdbserver-x68k) - クロス開発環境用リモートデバッガ
@@ -22,7 +15,14 @@
   * (Python 版はクロス開発環境 elf2x68k に含まれています)
   * [C++ 版ダウンロード](https://github.com/yunkya2/bas2c-x68k/releases) (X68k 実機/エミュレータ上で動作して BC.X の代わりに使用できます)
   * [C++ 版ドキュメント](https://github.com/yunkya2/bas2c-x68k/blob/main/README-bas2c.txt)
- 
+* (Qiita)[X68000の開発環境について](https://qiita.com/yunkya2/items/a02d04e9157b1e797983)
+* (Qiita)[macOSで始めるX68000開発環境構築](https://qiita.com/yunkya2/items/2a3bf750a7b578d282dc)
+
+#### プログラミング言語
+* [MicroPython for X68000](https://github.com/yunkya2/micropython-x68k) - X68000用MicroPython
+  * [ダウンロード](https://github.com/yunkya2/micropython-x68k/releases)
+  * [X68000版ドキュメント](https://github.com/yunkya2/micropython-x68k/blob/port-x68k/ports/x68k/README.md)
+
 #### ツール
 * [x68kserremote](https://github.com/yunkya2/x68kserremote) - シリアルポートを使ってX68000からWindowsファイルシステムにアクセス
   * [ダウンロード](https://github.com/yunkya2/x68kserremote/releases)
