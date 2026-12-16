@@ -58,6 +58,8 @@
   * [ダウンロード](https://github.com/yunkya2/pilederx_wifipcm/releases)
 
 #### X68000 Z
+* [めもりんく君Z](https://github.com/yunkya2/x68kzmemolink) - USBメモリ+リモートドライブ+ネットワーク通信+MimicX連携デバイス「めもりんく君Z」ファームウェア
+  * [ダウンロード](https://github.com/yunkya2/x68kzmemolink/releases)
 * [x68kzremotedrv](https://github.com/yunkya2/x68kzremotedrv) - Raspberry Pi Pico Wを使ってX68000 ZからWindowsファイルシステムにアクセス
   * [ダウンロード](https://github.com/yunkya2/x68kzremotedrv/releases)
 * [MimicZ-Pico](https://github.com/yunkya2/MimicZ-Pico) - Raspberry Pi Pico Wを使って[くにちこ氏](https://kunichiko.ohnaka.jp/)の[MimicX アプリ](https://kunichiko.ohnaka.jp/products/mimicx)でX68000 Zを制御
